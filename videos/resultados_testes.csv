@@ -1,0 +1,12 @@
+﻿arquivo;descricao;resultado_esperado;player_do_windows;reaplayer;observacoes
+01_controle_h264_aac.mp4;Controle: os dois players devem abrir;Abrir e reproduzir com som;;;
+02_h264_aac.mkv;MKV com H.264 (teste da conversão rápida sem perda);Abrir e reproduzir com som;;;
+03_vp9_opus.mkv;MKV com VP9 + Opus;Abrir e reproduzir com som;;;
+04_hevc_aac.mp4;H.265 (no Windows exige extensão HEVC da Store);Abrir e reproduzir com som;;;
+05_flv1_mp3.flv;FLV antigo (Flash Video);Abrir e reproduzir com som;;;
+06_mpeg4_mp3.avi;AVI estilo XviD;Abrir e reproduzir com som;;;
+07_theora_vorbis.ogv;OGV (Theora + Vorbis);Abrir e reproduzir com som;;;
+08_vp8_vorbis.webm;WebM antigo (VP8);Abrir e reproduzir com som;;;
+09_mpeg2_mp2.mpg;MPEG-2 (estilo DVD);Abrir e reproduzir com som;;;
+10_full_hd_h264.mp4;1080p para testar a redução de qualidade (1080p -> 480p);Abrir e reproduzir com som;;;
+11_so_audio.flac;Áudio FLAC (teste 'só áudio');Abrir e reproduzir com som;;;
